@@ -876,12 +876,6 @@ body.invitation-locked .open-invitation {
     font-size: 14px;
 }
 
-.chinese-quote {
-    margin: 25px 0 0;
-
-    color: #315b98 !important;
-    font: 25px var(--serif);
-}
 
 .story-text small {
     color: #8da0b2;
@@ -2079,7 +2073,7 @@ body.invitation-locked .hero-date {
 
 
 .hero {
-    padding-top: 90px!important;
+    padding-top: 100px!important;
 }
 .hero p {
     margin-top: 5px;
@@ -2114,20 +2108,71 @@ body.invitation-locked .hero-date {
     margin-bottom: 5px;
 }
 
+.hero-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
 
+.hero-photo {
+    width: 290px!important;
+    height: 350px!important;
+    max-width: 90%;
+}
+.hero-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+}
+.chinese-quote {
+    margin-bottom: 2px;
+}
 
+.story-note {
+    display: block;
+    margin-top: 0;
+}
 
 /* Special Font-size*/
 
-.hero-ornament.ornament-top {
-	
-	
-	
-    font-family: SimSun, "宋体", serif !important;
-	font-size: 38px!important;
-	//color: #9E7B4F;
-	//font-weight: 250;
+.story-number{
+	font-family: "Times New Roman", Times, serif!important;
 }
+.calendar-link{
+	font-family: "Times New Roman", Times, serif!important;
+}
+.date-label{
+	font-family: "Times New Roman", Times, serif!important;
+}
+.countingdown-s{
+	font-family: "Times New Roman", Times, serif!important;
+}
+.eyebrow{
+	font-family: "Times New Roman", Times, serif!important;
+	font-size: 20px!important;
+}
+.countdown {
+	font-family: "Times New Roman", Times, serif!important;
+}
+.footer-note{
+	font-family: "Times New Roman", Times, serif!important;	
+}
+.groom-name{
+	font-family: var(--script), Times, serif;
+	
+}
+.bride-name {
+	font-family: var(--script), Times, serif;
+	
+}
+
+.chinese-quote{
+	font-family: "Times New Roman", Times, serif;
+	color: #1F364D!important;	
+}
+	
 
 .seal {	
 	font-family: SimSun, "宋体", serif !important;	
