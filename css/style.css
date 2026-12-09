@@ -2078,14 +2078,55 @@ body.invitation-locked .hero-date {
 
 
 
+.hero {
+    padding-top: 90px!important;
+}
+.hero p {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+/* Dòng TRÂN TRỌNG KÍNH MỜI */
+.hero .eyebrow {
+    margin-bottom: 5px;
+}
+
+/* The beginning of forever */
+.hero .hero-script {
+    margin-top: 4px;
+    margin-bottom: 6px;
+}
+
+/* Tên cô dâu chú rể */
+.hero .couple-names {
+    margin-top: 5px;
+    margin-bottom: 8px;
+}
+
+/* WE ARE GETTING MARRIED */
+.hero .hero-subtitle {
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+/* Ngày cưới */
+.hero .hero-date {
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+
+
 
 /* Special Font-size*/
 
 .hero-ornament.ornament-top {
+	
+	
+	
     font-family: SimSun, "宋体", serif !important;
 	font-size: 38px!important;
 	//color: #9E7B4F;
-	font-weight: 600;
+	//font-weight: 250;
 }
 
 .seal {	
