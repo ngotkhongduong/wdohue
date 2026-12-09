@@ -2025,51 +2025,59 @@ body.invitation-locked .hero-date {
 }
 
 
+
 /* =========================================================
-   30. FIXED WIDTH 560PX — CENTER EVERYTHING
+   30. FIXED WIDTH 703PX — DESKTOP ONLY
    ========================================================= */
 
-html {
-    width: 100% !important;
-    min-width: 560px !important;
-    height: 100%;
+@media screen and (min-width: 768px) {
+
+    html {
+        width: 100% !important;
+        min-width: 560px !important;
+        height: 100%;
+    }
+
+    body {
+        width: 703px !important;
+        min-width: 703px !important;
+        max-width: 703px !important;
+
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    /* Căn giữa nội dung chính */
+    main,
+    .site-header,
+    footer {
+        width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Căn giữa các phần tử có chiều rộng giới hạn */
+    .intro-cp,
+    .story-grid,
+    .section-heading,
+    .event-grid,
+    .gallery-grid,
+    .rsvp-inner,
+    .date-card,
+    .quote-strip {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Không để ảnh vượt khỏi khung */
+    img {
+        max-width: 100%;
+    }
+
 }
 
-body {
-    width: 703px !important;
-    min-width: 703px !important;
-    max-width: 703px !important;
 
-    margin-left: auto !important;
-    margin-right: auto !important;
-}
 
-/* Căn giữa nội dung chính */
-main,
-.site-header,
-footer {
-    width: 100%;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-/* Căn giữa các phần tử có chiều rộng giới hạn */
-.intro-cp,
-.story-grid,
-.section-heading,
-.event-grid,
-.gallery-grid,
-.rsvp-inner,
-.date-card,
-.quote-strip {
-    margin-left: auto;
-    margin-right: auto;
-}
-
-/* Không để ảnh vượt khỏi khung 560px */
-img {
-    max-width: 100%;
-}
 
 /* Special Font-size*/
 
