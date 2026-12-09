@@ -2084,8 +2084,8 @@ body.invitation-locked .hero-date {
 .hero-ornament.ornament-top {
     font-family: SimSun, "宋体", serif !important;
 	font-size: 38px!important;
-	color: #9E7B4F;
-	font-weight: 800;
+	//color: #9E7B4F;
+	font-weight: 600;
 }
 
 .seal {	
