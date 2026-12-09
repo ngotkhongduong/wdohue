@@ -2639,7 +2639,7 @@ body.invitation-locked {
         width: 100%;
         box-sizing: border-box;
 
-        margin-top: 300px!important;
+        margin-top: 500px!important;
         margin-bottom: 8px;
 
         padding: 0 10px;
@@ -2649,7 +2649,7 @@ body.invitation-locked {
         align-items: center;
 
         text-align: center;
-        font-size: clamp(26px, 8vw, 38px);
+        font-size: clamp(30px, 8vw, 45px);
         line-height: 1.2;
     }
 
@@ -2667,7 +2667,7 @@ body.invitation-locked {
     }
 
 	.open-invitation {
-		margin-top: 200px!important;
+		margin-top: 100px!important;
 		margin-right: 0 !important;
 	}
 
