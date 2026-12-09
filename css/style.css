@@ -2162,7 +2162,7 @@ body.invitation-locked .hero-date {
 .groom-name,
 .bride-name {
 	font-family: var(--script), Times, serif;
-	font-size: clamp(40px, 6vw, 50px);	
+	font-size: clamp(48px, 6vw, 50px);	
 }
 
 .chinese-quote{
