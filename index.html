@@ -28,11 +28,8 @@
 
   <main>
     <section class="hero" id="home">
-      <div class="hero-ornament ornament-top">囍</div>
       <p class="eyebrow">TRÂN TRỌNG KÍNH MỜI</p>
-      <p class="hero-script">The beginning of forever</p>
-      <h1 class="couple-names"><span >Thành Đô </span><i>&</i><span> Bích Huệ</span></h1>
-      <p class="hero-subtitle">WE ARE GETTING MARRIED</p>
+      <h1 class="couple-names"><span class="groom-name">Thành Đô</span><i>　&　</i><span class="bride-name">Bích Huệ</span></h1>
       <button class="hero-photo photo-frame invitation-trigger"
         type="button"
         data-open-invitation
@@ -41,7 +38,7 @@
       </button>
       <p class="hero-date" data-wedding-date>NGÀY ... THÁNG ... NĂM ...</p>
       <button class="open-invitation" id="openInvitation">
-        <span class="seal">囍</span>
+        <span class="seal">‪‪𑣲⋆</span>
         <span class="tapp">Chạm để mở thiệp</span>
       </button>
       <div class="scroll-note">SCROLL TO EXPLORE <span>↓</span></div>
@@ -49,10 +46,10 @@
 
     <section class="intro reveal" id="invitation">
       <p class="eyebrow">SAVE THE DATE</p>
-      <div class="chinese-mark">良缘</div>
-      <h2>Two souls, one beautiful journey.</h2>
-      <p class="intro-cp">Có những cuộc gặp gỡ tưởng chừng ngẫu nhiên, nhưng lại trở thành điều tuyệt vời nhất. Tình cảm chân thành nhất, là cả hai đều tự nguyện lựa chọn đối phương, mỗi ngày.</p>
       <div class="couple-signature">Thành Đô <span>&</span> Bích Huệ</div>
+	  <h2>Two souls, one beautiful journey.</h2>
+      <p class="intro-cp">Có những cuộc gặp gỡ tưởng chừng ngẫu nhiên, nhưng lại trở thành điều tuyệt vời nhất. Tình cảm chân thành nhất, là cả hai đều tự nguyện lựa chọn đối phương, mỗi ngày.</p>
+      
       <div class="date-card">
         <span class="date-label">THE WEDDING CELEBRATION</span>
         <strong id="weddingDateLong">Ngày ... tháng ... năm ...</strong>
@@ -64,10 +61,10 @@
       <p class="eyebrow">COUNTING DOWN TO FOREVER</p>
       <h2>Our special day</h2>
       <div class="countdown" aria-live="polite">
-        <div><strong id="days">00</strong><span>NGÀY</span></div>
-        <i>:</i><div><strong id="hours">00</strong><span>GIỜ</span></div>
-        <i>:</i><div><strong id="minutes">00</strong><span>PHÚT</span></div>
-        <i>:</i><div><strong id="seconds">00</strong><span>GIÂY</span></div>
+        <div><strong class = "countingdown-s" id="days">00</strong><span>NGÀY</span></div>
+        <i>:</i><div><strong class = "countingdown-s" id="hours">00</strong><span>GIỜ</span></div>
+        <i>:</i><div><strong class = "countingdown-s" id="minutes">00</strong><span>PHÚT</span></div>
+        <i>:</i><div><strong class = "countingdown-s" id="seconds">00</strong><span>GIÂY</span></div>
       </div>
     </section>
 
@@ -83,7 +80,7 @@
           <span class="story-number">FOREVER</span>
           <h3>From hello<br>to always.</h3>
           <p class="story-quote">Từ những câu chuyện nhỏ mỗi ngày đến những ước mơ lớn cho tương lai, hy vọng ai cũng là No.1 trong lòng đối phương.</p>
-          <p class="chinese-quote">执子之手，与子偕老</p>
+          <p class="chinese-quote">Hand in hand, till the end of time.</p>
           <small class="story-note">Nắm tay nhau, cùng đi đến bạc đầu.</small>
         </div>
       </div>
@@ -104,7 +101,7 @@
           <p class="event-time" id="ceremonyTime">10:30 — ...</p>
           <p class="event-place" id="ceremonyPlace">Tư gia nhà trai / nhà gái</p>
           <p class="event-address" id="ceremonyAddress">Địa chỉ sẽ được cập nhật</p>
-          <a class="text-link" id="ceremonyMap" href="#" target="_blank" rel="noopener">૮₍˶ᵔ ᵕ ᵔ˶ ₎ა ↗</a>
+          <a class="text-link" id="ceremonyMap" href="#" target="_blank" rel="noopener"></a>
         </article>
         <article class="event-card">
           <span class="event-icon">✧</span>
@@ -139,7 +136,7 @@
         <p>Sự hiện diện của bạn là niềm vui và niềm vinh hạnh đối với chúng mình.</p>
         <form id="rsvpForm">
           <label for="guestName">Tên của bạn</label>
-          <input id="guestName" name="guestName" type="text" placeholder="Nhập họ và tên" required>
+          <input id="guestName" name="guestName" type="text" placeholder="Nhập tên của bạn 𐚁" required>
           <label for="attendance">Bạn sẽ tham dự chứ?</label>
           <select id="attendance" name="attendance" required>
             <option value="">Vui lòng chọn</option>
@@ -154,22 +151,19 @@
           <label for="message">Lời chúc gửi đến cô dâu chú rể</label>
           <textarea id="message" name="message" rows="3" placeholder="Gửi chúng mình một lời chúc nhé..."></textarea>
           <button class="submit-button" type="submit">Gửi xác nhận & lời chúc</button>
-          <p class="form-note" id="formMessage">* Một lần nữa, xin chân thành cảm ơn lời chúc của bạn.</p>
+          <p class="form-note" id="formMessage">* Một lần nữa, xin chân thành cảm ơn lời chúc phúc của bạn.</p>
         </form>
       </div>
     </section>
 
     <section class="thankyou reveal">
-      <div class="chinese-mark">囍</div>
-      <p class="eyebrow">WITH LOVE & GRATITUDE</p>
       <h2>Thank you</h2>
       <p class="thanks-ag">Cảm ơn bạn đã là một phần trong hành trình yêu thương của chúng mình.</p>
-      <div class="couple-signature">Thành Đô <span>&</span> Bích Huệ</div>
       <p class="footer-date" data-wedding-date>NGÀY ... THÁNG ... NĂM ...</p>
     </section>
   </main>
 
-  <footer>MADE WITH LOVE · Đô & Huệ</footer>
+  <footer class="footer-note">MADE WITH LOVE · Đô & Huệ</footer>
   <div class="lightbox" id="lightbox" aria-hidden="true">
 
     <button class="lightbox-close" aria-label="Đóng ảnh">×</button>
