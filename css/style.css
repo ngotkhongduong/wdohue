@@ -2632,14 +2632,14 @@ body.invitation-locked {
 	.groom-name,
 	.bride-name {
 		font-family: var(--script), Times, serif;
-		font-size: clamp(30px, 6vw, 35px);	
+		font-size: clamp(20px, 6vw, 30px);	
 	}
 
     .hero .couple-names {
         width: 100%;
         box-sizing: border-box;
 
-        margin-top: 0 !important;
+        margin-top: 300px!important;
         margin-bottom: 8px;
 
         padding: 0 10px;
@@ -2649,7 +2649,7 @@ body.invitation-locked {
         align-items: center;
 
         text-align: center;
-        font-size: clamp(30px, 8vw, 42px);
+        font-size: clamp(20px, 8vw, 30px);
         line-height: 1.2;
     }
 
