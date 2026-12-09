@@ -2628,6 +2628,12 @@ body.invitation-locked {
    ========================================================= */
 
 @media screen and (max-width: 767px) {
+	
+	.groom-name,
+	.bride-name {
+		font-family: var(--script), Times, serif;
+		font-size: clamp(30px, 6vw, 35px);	
+	}
 
     .hero .couple-names {
         width: 100%;
