@@ -124,7 +124,7 @@ a {
 
     font: 600 27px var(--serif);
     letter-spacing: 3px;
-	transform: translateX(-60px);
+	transform: translateX(-8px);
 }
 
 .brand span {
@@ -2129,5 +2129,26 @@ body.invitation-locked .hero-date {
 	font-family: "Times New Roman", Times, serif !important;
 }
 .thanks-ag {
+	font-family: "Times New Roman", Times, serif !important;
+}
+.submit-button{
+	font-family: "Times New Roman", Times, serif !important;
+}
+
+#rsvpForm{
+	font-family: "Times New Roman", Times, serif !important;
+}
+
+#guestName{
+	font-family: "Times New Roman", Times, serif !important;
+}
+
+#attendance{
+	font-family: "Times New Roman", Times, serif !important;
+}
+#guestCount{
+	font-family: "Times New Roman", Times, serif !important;
+}
+#message{
 	font-family: "Times New Roman", Times, serif !important;
 }
