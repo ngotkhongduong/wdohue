@@ -346,7 +346,7 @@ a {
 
     box-shadow: var(--shadow);
 
-    transform: rotate(-2deg);
+    /* transform: rotate(-2deg); */
     cursor: pointer;
 }
 
@@ -398,20 +398,11 @@ a {
    7. DATE AND OPEN INVITATION BUTTON
    ========================================================= */
 
-.hero-date {
-    margin: 24px 0 12px;
-
-    color: #294f85;
-
-    font-size: 11px;
-    letter-spacing: 3px;
-    line-height: 1.4;
-}
 
 .open-invitation {
     position: relative;
     z-index: 2;
-
+	
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -925,11 +916,6 @@ body.invitation-locked .open-invitation {
     font-size: 27px;
 }
 
-.event-card .eyebrow {
-    margin-top: 12px;
-	
-}
-
 .event-card h3 {
     margin: 3px 0 10px;
 
@@ -1399,9 +1385,6 @@ footer {
         font-size: 120px;
     }
 
-    .hero-photo {
-        height: 260px;
-    }
 
     /* Locked cover */
 
@@ -1812,7 +1795,11 @@ body {
 /* One continuous watercolor canvas behind the whole invitation */
 html,
 body {
-    background-color: #f8fbff;
+    width: 100%;
+    min-height: 100%;
+    margin: 0 !important;
+    padding: 0 !important;
+	background-color: #edf4ff;
 }
 
 body {
@@ -1964,7 +1951,7 @@ body.invitation-locked .hero .eyebrow,
 .hero-subtitle,
 body.invitation-locked .hero-subtitle,
 .hero-date,
-body.invitation-locked .hero-date {
+body.invitation-locked {
     color: #405f89 !important;
 }
 
@@ -2073,15 +2060,11 @@ body.invitation-locked .hero-date {
 
 
 .hero {
-    padding-top: 100px!important;
+    padding-top: 0px!important;
 }
 .hero p {
-    margin-top: 5px;
-    margin-bottom: 5px;
-}
-/* Dòng TRÂN TRỌNG KÍNH MỜI */
-.hero .eyebrow {
-    margin-bottom: 5px;
+    margin-top: 0px;
+    margin-bottom: 0px;
 }
 
 /* The beginning of forever */
@@ -2092,8 +2075,17 @@ body.invitation-locked .hero-date {
 
 /* Tên cô dâu chú rể */
 .hero .couple-names {
-    margin-top: 5px;
+    margin-top: 455px!important;
     margin-bottom: 8px;
+}
+.hero .groom-name{
+	margin-left: 205px;
+}
+.hero .bride-name{
+	margin-right: 155px;
+}
+.hero .couple-and{
+	margin-left: 0px;
 }
 
 /* WE ARE GETTING MARRIED */
@@ -2103,29 +2095,201 @@ body.invitation-locked .hero-date {
 }
 
 /* Ngày cưới */
-.hero .hero-date {
-    margin-top: 10px;
-    margin-bottom: 5px;
+.save-the-date {
+    position: relative;
+	z-index: 2;
+    text-align: center;
+	margin-top: 590px!important;
+	margin-right: 300px!important;
+    color: #294f85;
+    font-size: 11px;
+    letter-spacing: 3px;
+    line-height: 1.4;
 }
+
+.hero .hero-date {
+    position: relative;
+	z-index: 2;
+	margin-left: 250px!important;
+    text-align: center;	
+    color: #294f85;
+    font-size: 11px;
+    letter-spacing: 3px;
+    line-height: 1.4;
+}
+
+
 
 .hero-photo img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center top;
+    object-position: left top!important;
 }
 
-.hero-photo {
-    width: 290px!important;
-    height: 350px!important;
-    max-width: 90%;
-}
 .hero-photo img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center 20%;
 }
+
+
+/* Khung chứa ảnh và tên cô dâu chú rể */
+
+.hero-photo-wrap .open-invitation {
+    position: absolute;
+    z-index: 10;
+    top: 5%;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    white-space: nowrap;
+	height: 45px;
+	margin-top: 395px !important;
+	margin-left: 195px!important;
+}
+
+/* Nút ảnh cưới */
+.hero {
+    margin: 0 !important;
+    padding: 0 !important;
+    gap: 0 !important;
+}
+
+.hero-photo-wrap {
+    margin: 0 !important;
+    padding: 0 !important;
+    gap: 0 !important;
+	position: relative;
+    width: fit-content;
+    max-width: 90%;
+    margin: 20px auto;
+	width: 100%;
+    height: 100vh;
+    min-height: 100vh;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.hero p,
+.hero h1,
+.hero-photo-wrap p,
+.hero-photo-wrap h1 {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+
+.hero-photo {
+    display: block;
+    position: relative;
+	top: 0px!important;
+	right: 0 !important;
+    left: auto !important;	
+    width: 830px!important;
+    height: 680px!important;
+	margin: 0 !important;	
+    max-width: 100%;
+    margin: 0 auto;
+	object-fit: cover;
+}
+
+
+/* Tên cô dâu chú rể nằm trên ảnh */
+.hero-photo-wrap .couple-names {
+    position: absolute;
+    top: 8%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 5;
+
+    width: 100%;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    white-space: nowrap;
+
+    color: #ffffff;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+    pointer-events: none;
+}
+
+/* Hiệu ứng tên chú rể: từ trái sang */
+.hero-photo-wrap .groom-name {
+    display: inline-block;
+    animation: groomEnter 1s ease-out both;
+}
+
+/* Hiệu ứng dấu &: từ dưới lên */
+.hero-photo-wrap .couple-names i {
+    display: inline-block;
+    font-style: italic;
+    animation: ampersandEnter 1s ease-out both;
+    animation-delay: 0.3s;
+}
+
+/* Hiệu ứng tên cô dâu: từ phải sang */
+.hero-photo-wrap .bride-name {
+    display: inline-block;
+    animation: brideEnter 1s ease-out both;
+    animation-delay: 0.5s;
+}
+
+/* Chú rể trượt từ trái sang */
+@keyframes groomEnter {
+    from {
+        opacity: 0;
+        transform: translateX(-70px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Dấu & trượt từ dưới lên */
+@keyframes ampersandEnter {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Cô dâu trượt từ phải sang */
+@keyframes brideEnter {
+    from {
+        opacity: 0;
+        transform: translateX(70px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Hạn chế chuyển động nếu người dùng bật chế độ giảm hiệu ứng */
+@media (prefers-reduced-motion: reduce) {
+    .hero-photo-wrap .groom-name,
+    .hero-photo-wrap .bride-name,
+    .hero-photo-wrap .couple-names i {
+        animation: none;
+        opacity: 1;
+    }
+}
+
+
 .chinese-quote {
     margin-bottom: 2px;
 }
@@ -2135,7 +2299,35 @@ body.invitation-locked .hero-date {
     margin-top: 0;
 }
 
+.event-place {
+    margin-bottom: 1px !important;
+}
+
+.event-time-lunar {
+    margin-top: 0 !important;
+}
+
+
 /* Special Font-size*/
+.save-the-date{
+	font-family: var(--script), Times, serif!important;
+	font-size: 30px!important;
+	
+	color: red!important;
+}
+.wedding-reception{
+	font-family: "Times New Roman", Times, serif!important;
+}
+.event-time{
+	font-family: "Times New Roman", Times, serif!important;
+}
+
+.hero-date {
+	font-family: "Times New Roman", Times, serif!important;
+	font-size: 40px!important;
+	color: red!important;
+	font-style: italic;
+}
 
 .story-number{
 	font-family: "Times New Roman", Times, serif!important;
@@ -2162,7 +2354,7 @@ body.invitation-locked .hero-date {
 .groom-name,
 .bride-name {
 	font-family: var(--script), Times, serif;
-	font-size: clamp(46px, 6vw, 48px);	
+	font-size: clamp(48px, 6vw, 50px);	
 }
 
 .chinese-quote{
@@ -2235,3 +2427,199 @@ body.invitation-locked .hero-date {
 #message{
 	font-family: "Times New Roman", Times, serif !important;
 }
+
+
+
+
+/*Top of photo*/
+
+/* =========================================================
+   HERO PHOTO — FULL BACKGROUND COVER
+   ========================================================= */
+
+
+/* Ảnh phủ kín background */
+.hero-photo.photo-frame.invitation-trigger {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    margin: 0;
+    padding: 0;
+
+    border: none;
+    border-radius: 0;
+
+    transform: none;
+    overflow: hidden;
+
+    background: transparent;
+
+    cursor: pointer;
+    z-index: 1;
+}
+
+/* Hình ảnh */
+.hero-photo.photo-frame.invitation-trigger img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: left center;
+
+    transform: none;
+}
+
+/* Không nghiêng ảnh khi hover */
+.hero-photo.photo-frame.invitation-trigger:hover,
+.hero-photo.photo-frame.invitation-trigger:hover img {
+    transform: none;
+}
+
+
+/*Calendar*/
+
+
+/* =========================================================
+   WEDDING CALENDAR — LỊCH THÁNG 12/2026
+   ========================================================= */
+
+
+.wedding-calendar {
+    width: 100%;
+    max-width: 490px;
+
+    padding: 35px 25px 30px;
+    margin: 0 auto;
+
+    background: #f0f6fc;
+    color: #304f75;
+
+    border: 1px solid rgba(111, 148, 187, 0.25);
+    border-radius: 16px;
+
+    box-shadow: 0 8px 25px rgba(68, 104, 145, 0.15);
+}
+
+/* Tên tháng */
+
+.calendar-title {
+    margin-bottom: 35px;
+
+    font-family: "Great Vibes", cursive;
+    font-size: 36px;
+    font-weight: 400;
+
+    text-align: center;
+    color: #41658f;
+}
+
+/* Thứ trong tuần và ngày */
+
+.calendar-weekdays,
+.calendar-days {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    align-items: center;
+    justify-items: center;
+}
+
+/* Thứ trong tuần */
+
+.calendar-weekdays {
+    padding-bottom: 12px;
+    margin-bottom: 15px;
+
+    border-bottom: 2px solid #7899bd;
+}
+
+.calendar-weekdays span {
+    width: 100%;
+
+    text-align: center;
+
+    font-family: "Times New Roman", serif;
+    font-size: 14px;
+
+    color: #7188a3;
+}
+
+/* Các ngày */
+
+.calendar-days {
+    row-gap: 13px;
+}
+
+.calendar-days > span {
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: "Times New Roman", serif;
+    font-size: 15px;
+
+    color: #405b7b;
+}
+
+/* Ngày trống */
+
+.calendar-days > .empty {
+    visibility: hidden;
+}
+
+/* Ngày cưới */
+
+.calendar-days .wedding-day-selected {
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: #426b9b;
+    color: #ffffff;
+
+    font-weight: 700;
+
+    box-shadow: 0 3px 8px rgba(55, 91, 135, 0.25);
+}
+
+/* Responsive */
+
+@media (max-width: 480px) {
+
+    .wedding-calendar {
+        max-width: 100%;
+        padding: 28px 12px;
+    }
+
+    .calendar-title {
+        font-size: 31px;
+    }
+
+    .calendar-days {
+        row-gap: 10px;
+    }
+
+    .calendar-days > span {
+        width: 29px;
+        height: 29px;
+        font-size: 13px;
+    }
+
+    .calendar-days .wedding-day-selected {
+        width: 29px;
+        height: 29px;
+    }
+}
+

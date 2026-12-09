@@ -199,9 +199,7 @@ const musicPlaylist = [
     "music/wedding_09.mp3",
     "music/wedding_10.mp3",
     "music/wedding_11.mp3",
-    "music/wedding_12.mp3",
-    "music/wedding_13.mp3",
-    "music/wedding_14.mp3" 
+    "music/wedding_12.mp3"    
 ];
 
 let currentTrack = "";
@@ -445,7 +443,7 @@ function openInvitation() {
     document.body.classList.remove("invitation-locked");
     document.body.classList.add("invitation-opened");
 
-    const invitation = $("#invitation");
+    const invitation = $("#events");
 
     // Phát nhạc ngay trong thao tác click của người dùng.
     startBackgroundMusic();

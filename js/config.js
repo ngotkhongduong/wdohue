@@ -8,7 +8,7 @@ date: new Date(2026, 11, 27, 10, 30, 0),
 // Lễ tại nhà gái
 ceremony: {
 time: "9:00",
-place: "Nhà gái",
+place: "Ngày 27 tháng 12 năm 2026",
 addressLines: [
 "Ông: Vũ Văn Ba",
 "Bà: Bùi Thị Hồng",
@@ -20,7 +20,7 @@ map: "https://ngotkhongduong.github.io/wdohue/"
 // Tiệc tại nhà trai
 reception: {
 time: "10:30",
-place: "Nhà trai",
+place: "Ngày 27 tháng 12 năm 2026",
 addressLines: [
 "Ông: Nguyễn Văn Trường",
 "Bà: Bùi Thị Mơ",

@@ -27,21 +27,150 @@
   </header>
 
   <main>
-    <section class="hero" id="home">
-      <p class="eyebrow">TRÂN TRỌNG KÍNH MỜI</p>
-      <h1 class="couple-names"><span class="groom-name">Thành Đô</span><i> & </i><span class="bride-name">Bích Huệ</span></h1>
-      <button class="hero-photo photo-frame invitation-trigger"
-        type="button"
-        data-open-invitation
-        aria-label="Chạm để mở thiệp">
-        <img src="images/00.jpg" alt="Chạm để mở thiệp" onerror="this.parentElement.classList.add('image-empty')">
-      </button>
-      <p class="hero-date" data-wedding-date>NGÀY ... THÁNG ... NĂM ...</p>
-      <button class="open-invitation" id="openInvitation">
-        <span class="seal">‪‪𑣲⋆</span>
-        <span class="tapp">Chạm để mở thiệp</span>
-      </button>
-      <div class="scroll-note">SCROLL TO EXPLORE <span>↓</span></div>
+    <section class="hero" id="home">      
+
+		<div class="hero-photo-wrap">
+			<button class="open-invitation" id="openInvitation">
+					<span class="seal">‪‪𑣲⋆</span>
+					<span class="tapp">Chạm để mở thiệp</span>
+			</button>	
+			<h1 class="couple-names">				
+				<span class="groom-name">Thành Đô</span>
+				
+				<span class="bride-name"><br><i class="couple-and"> & </i> Bích Huệ</span>
+				<br>								
+			</h1>
+			<h2 class="save-the-date">Save the date 𝄞
+			<p class="hero-date" data-wedding-date>NGÀY ... THÁNG ... NĂM ...</p></h2>
+			
+
+			<button class="hero-photo photo-frame invitation-trigger"
+				type="button"
+				data-open-invitation
+				aria-label="Chạm để mở thiệp">
+				<img src="images/00.jpg"
+					 alt="Chạm để mở thiệp"
+					 onerror="this.parentElement.classList.add('image-empty')">
+			</button>
+			
+			
+			
+		</div>      
+           
+    </section>
+	
+	<section class="events-section reveal" id="events">
+      <div class="section-heading">
+		<p class="eyebrow">TRÂN TRỌNG KÍNH MỜI</p>
+        <p class="eyebrow">ĐẾN THAM DỰ LỄ CƯỚI CỦA</p>
+		<span class="groom-name">Thành Đô</span><i> 𐚁 </i><span class="bride-name">Bích Huệ</span>
+        <h2>Wedding day</h2>
+        <p>Rất mong được đón tiếp bạn trong ngày vui của gia đình chúng mình.</p>
+      </div>
+      <div class="event-grid">
+	     <article class="event-card">
+          <span class="event-icon">✧</span>
+          <p class="eyebrow">WEDDING RECEPTION</p>
+          <h3 class="wedding-reception">Tiệc cưới nhà trai</h3>
+          <p class="event-time" id="receptionTime">10:30 — ...</p>
+          <p class="event-place" id="receptionPlace">Tên nhà hàng / địa điểm</p>
+		  <p class="event-time-lunar">(Tức ngày 19 tháng 11 năm Bính Ngọ)</p>
+          <p class="event-address" id="receptionAddress">Địa chỉ sẽ được cập nhật</p>
+          <a class="text-link" id="receptionMap" href="#" target="_blank" rel="noopener">Xem bản đồ ↗</a>
+        </article>
+        <article class="event-card">
+          <span class="event-icon">♡</span>
+          <p class="eyebrow">CEREMONY</p>
+          <h3 class="wedding-reception">Tiệc cưới nhà gái</h3>
+          <p class="event-time" id="ceremonyTime">10:30 — ...</p>
+          <p class="event-place" id="ceremonyPlace">Tư gia nhà trai / nhà gái</p>
+		  <p class="event-time-lunar">(Tức ngày 19 tháng 11 năm Bính Ngọ)</p>
+          <p class="event-address" id="ceremonyAddress">Địa chỉ sẽ được cập nhật</p>
+          <a class="text-link" id="ceremonyMap" href="#" target="_blank" rel="noopener"></a>
+        </article>
+
+      </div>
+      <a class="calendar-link" id="calendarLink" href="#">＋ Lưu ngày cưới vào lịch</a>
+	  <!-- LỊCH THÁNG 12/2026 -->
+        <div class="wedding-calendar">
+
+            <div class="calendar-title">
+                Tháng 12 / 2026
+            </div>
+
+            <div class="calendar-weekdays">
+                <span>T2</span>
+                <span>T3</span>
+                <span>T4</span>
+                <span>T5</span>
+                <span>T6</span>
+                <span>T7</span>
+                <span>CN</span>
+            </div>
+
+            <div class="calendar-days">
+
+                <!-- Tuần 1 -->
+                <span class="empty"></span>
+                <span>1</span>
+                <span>2</span>
+                <span>3</span>
+                <span>4</span>
+                <span>5</span>
+                <span>6</span>
+
+                <!-- Tuần 2 -->
+                <span>7</span>
+                <span>8</span>
+                <span>9</span>
+                <span>10</span>
+                <span>11</span>
+                <span>12</span>
+                <span>13</span>
+
+                <!-- Tuần 3 -->
+                <span>14</span>
+                <span>15</span>
+                <span>16</span>
+                <span>17</span>
+                <span>18</span>
+                <span>19</span>
+                <span>20</span>
+
+                <!-- Tuần 4 -->
+                <span>21</span>
+                <span>22</span>
+                <span>23</span>
+                <span>24</span>
+                <span>25</span>
+                <span>26</span>
+                <span class="wedding-day-selected">
+                    <span>27</span>
+                </span>
+
+                <!-- Tuần 5 -->
+                <span>28</span>
+                <span>29</span>
+                <span>30</span>
+                <span>31</span>
+                <span class="empty"></span>
+                <span class="empty"></span>
+                <span class="empty"></span>
+
+            </div>
+
+        </div>
+    </section>
+	
+	<section class="countdown-section reveal">
+      <p class="eyebrow">COUNTING DOWN TO FOREVER</p>
+      <h2>Our special day</h2>
+      <div class="countdown" aria-live="polite">
+        <div><strong class = "countingdown-s" id="days">00</strong><span>NGÀY</span></div>
+        <i>:</i><div><strong class = "countingdown-s" id="hours">00</strong><span>GIỜ</span></div>
+        <i>:</i><div><strong class = "countingdown-s" id="minutes">00</strong><span>PHÚT</span></div>
+        <i>:</i><div><strong class = "countingdown-s" id="seconds">00</strong><span>GIÂY</span></div>
+      </div>
     </section>
 
     <section class="intro reveal" id="invitation">
@@ -57,16 +186,7 @@
       </div>
     </section>
 
-    <section class="countdown-section reveal">
-      <p class="eyebrow">COUNTING DOWN TO FOREVER</p>
-      <h2>Our special day</h2>
-      <div class="countdown" aria-live="polite">
-        <div><strong class = "countingdown-s" id="days">00</strong><span>NGÀY</span></div>
-        <i>:</i><div><strong class = "countingdown-s" id="hours">00</strong><span>GIỜ</span></div>
-        <i>:</i><div><strong class = "countingdown-s" id="minutes">00</strong><span>PHÚT</span></div>
-        <i>:</i><div><strong class = "countingdown-s" id="seconds">00</strong><span>GIÂY</span></div>
-      </div>
-    </section>
+
 
     <section class="story-section reveal" id="story">
       <div class="section-heading">
@@ -87,34 +207,6 @@
       <div class="quote-strip">“You are my today and all of my tomorrows.”</div>
     </section>
 
-    <section class="events-section reveal" id="events">
-      <div class="section-heading">
-        <p class="eyebrow">JOIN US</p>
-        <h2>Wedding day</h2>
-        <p>Rất mong được đón tiếp bạn trong ngày vui của gia đình chúng mình.</p>
-      </div>
-      <div class="event-grid">
-        <article class="event-card">
-          <span class="event-icon">♡</span>
-          <p class="eyebrow">CEREMONY</p>
-          <h3>Lễ thành hôn</h3>
-          <p class="event-time" id="ceremonyTime">10:30 — ...</p>
-          <p class="event-place" id="ceremonyPlace">Tư gia nhà trai / nhà gái</p>
-          <p class="event-address" id="ceremonyAddress">Địa chỉ sẽ được cập nhật</p>
-          <a class="text-link" id="ceremonyMap" href="#" target="_blank" rel="noopener"></a>
-        </article>
-        <article class="event-card">
-          <span class="event-icon">✧</span>
-          <p class="eyebrow">WEDDING RECEPTION</p>
-          <h3>Lễ thành hôn</h3>
-          <p class="event-time" id="receptionTime">10:30 — ...</p>
-          <p class="event-place" id="receptionPlace">Tên nhà hàng / địa điểm</p>
-          <p class="event-address" id="receptionAddress">Địa chỉ sẽ được cập nhật</p>
-          <a class="text-link" id="receptionMap" href="#" target="_blank" rel="noopener">Xem bản đồ ↗</a>
-        </article>
-      </div>
-      <a class="calendar-link" id="calendarLink" href="#">＋ Lưu ngày cưới vào lịch</a>
-    </section>
 
     <section class="gallery-section reveal" id="gallery">
       <div class="section-heading">
