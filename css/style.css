@@ -1336,8 +1336,8 @@ footer {
     /* Header */
 
     .site-header {
-        height: 66px;
-        padding: 0 25px;
+        height: 35px;
+        padding: 0 15px;
     }
 
     .menu-toggle {
@@ -2672,11 +2672,13 @@ body.invitation-locked {
 	}
 
     .hero .save-the-date {
+		margin-left: 0 !important;
         text-align: left;
         font-size: clamp(18px, 5vw, 24px);
     }
 
     .hero .hero-date {
+		margin-right: 0 !important;
         text-align: right;
         font-size: clamp(13px, 3.8vw, 17px);
     }
