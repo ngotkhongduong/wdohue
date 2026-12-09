@@ -2159,13 +2159,10 @@ body.invitation-locked .hero-date {
 .footer-note{
 	font-family: "Times New Roman", Times, serif!important;	
 }
-.groom-name{
-	font-family: var(--script), Times, serif;
-	
-}
+.groom-name,
 .bride-name {
 	font-family: var(--script), Times, serif;
-	
+	font-size: clamp(40px, 6vw, 50px);	
 }
 
 .chinese-quote{
