@@ -511,8 +511,10 @@ p {
     font: 20px SimSun, "宋体", serif !important;
 }
 
-.tapp {
-    font: 15px "Times New Roman", Times, serif !important;
+#openInvitation .tapp {
+    font-family: "Times New Roman", Times, serif !important;
+    font-size: 15px !important;
+    font-weight: normal !important;
 }
 
 .hero-photo-wrap .open-invitation {
