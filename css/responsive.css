@@ -519,3 +519,183 @@
         padding: 7px 18px;
     }
 }
+
+
+/* =========================================================
+   MOBILE HERO SYNC WITH DESKTOP / LAPTOP
+   ========================================================= */
+
+@media screen and (max-width: 760px) {
+
+    /* 1. Giữ khu vực hero full màn hình và không bị padding đẩy lệch */
+    .hero,
+    body.invitation-locked .hero,
+    body.invitation-opened .hero {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        min-height: 100svh !important;
+        height: 100svh !important;
+        max-height: 100svh !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        overflow: hidden !important;
+        background: transparent !important;
+    }
+
+    /* 2. Giữ khung ảnh 00.jpg trọn chiều cao màn hình như trên laptop */
+    .hero-photo-wrap,
+    body.invitation-locked .hero-photo-wrap,
+    body.invitation-opened .hero-photo-wrap {
+        position: relative !important;
+        height: 100svh !important;
+        max-height: 100svh !important;
+        width: auto !important;
+        max-width: 100% !important;
+        aspect-ratio: 3 / 4;
+        min-height: 0 !important;
+        margin: 0 auto !important;
+        padding: 0 !important;
+        overflow: hidden !important;
+    }
+
+    .hero-photo.photo-frame.invitation-trigger,
+    body.invitation-locked .hero-photo.photo-frame.invitation-trigger {
+        position: relative !important;
+        inset: auto !important;
+        display: block !important;
+        width: 100% !important;
+        height: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: 0 !important;
+        border-radius: 0 !important;
+        background: transparent !important;
+    }
+
+    .hero-photo.photo-frame.invitation-trigger img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: contain !important;
+        object-position: center !important;
+    }
+
+    /* 3. Lớp phủ giữ đúng tỷ lệ như trên laptop */
+    .hero-overlay-content {
+        position: absolute !important;
+        inset: 0 !important;
+        z-index: 10 !important;
+        pointer-events: none !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: space-between !important;
+        padding: 8% 5% 5% !important;
+    }
+
+    /* 4. Trái tim lớn vừa vặn trên màn hình hẹp của điện thoại */
+    .hero-center-stack {
+        margin: auto auto 6% auto !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        width: 100% !important;
+    }
+
+    .hero-center-stack .hero-heart-box,
+    .hero-heart-box {
+        position: relative !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: min(320px, 78vw) !important;
+        aspect-ratio: 240 / 210 !important;
+        margin: 0 auto 10px auto !important;
+        transform: translateX(3%) rotate(6deg) !important;
+        transform-origin: center center !important;
+        overflow: visible !important;
+    }
+
+    /* 5. Tên cặp đôi bên trong trái tim không bị vỡ cỡ chữ trên mobile */
+    .hero-heart-box .couple-names,
+    body.invitation-locked .hero .hero-heart-box .couple-names {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        z-index: 5 !important;
+        width: 84% !important;
+        max-width: 84% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 2px !important;
+        transform: rotate(-6deg) translateY(-15%) !important;
+        text-align: center !important;
+    }
+
+    .hero-heart-box .groom-name,
+    .hero-heart-box .bride-name,
+    .hero .hero-heart-box .groom-name,
+    .hero .hero-heart-box .bride-name {
+        display: block !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        font-family: var(--script), "Great Vibes", cursive !important;
+        font-size: clamp(28px, 7.6vw, 38px) !important;
+        line-height: 1.15 !important;
+    }
+
+    .hero-heart-box .bride-name,
+    .hero .hero-heart-box .bride-name {
+        padding-left: 18px !important;
+    }
+
+    /* 6. Save the date & Ngày cưới giữ kích thước rõ nét trên mobile */
+    .hero-center-stack .save-the-date,
+    body.invitation-locked .hero .hero-center-stack .save-the-date {
+        margin: 0 0 2px 0 !important;
+        font-size: clamp(22px, 6.2vw, 30px) !important;
+        line-height: 1.15 !important;
+        text-align: center !important;
+    }
+
+    .hero-center-stack .hero-date,
+    body.invitation-locked .hero .hero-center-stack .hero-date {
+        margin: 0 !important;
+        font-size: clamp(21px, 6vw, 30px) !important;
+        line-height: 1.15 !important;
+        text-align: center !important;
+    }
+
+    /* 7. Nút Chạm để mở thiệp gọn đẹp ở góc dưới bên phải */
+    .hero-overlay-content > .open-invitation,
+    body.invitation-locked .hero-overlay-content > .open-invitation {
+        align-self: flex-end !important;
+        margin: 0 !important;
+        padding: 7px 13px !important;
+        gap: 6px !important;
+        pointer-events: auto !important;
+    }
+
+    .hero-overlay-content > .open-invitation .tapp {
+        font-size: 11px !important;
+    }
+}
+
+@media screen and (max-width: 760px) {
+    .gallery-grid .gallery-item.tall-21 {
+        grid-column: 1 / -1 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .gallery-grid .gallery-item.tall-21 img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center 20% !important;
+    }
+}
