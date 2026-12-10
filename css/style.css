@@ -440,22 +440,6 @@ p {
     transform: translateX(-50%);
 }
 
-.hero .couple-names {
-    margin-top: 455px !important;
-    margin-bottom: 8px;
-}
-
-.hero .groom-name {
-    margin-left: 205px;
-}
-
-.hero .bride-name {
-    margin-right: 155px;
-}
-
-.hero .couple-and {
-    margin-left: 0;
-}
 
 .hero-photo-wrap .groom-name {
     display: inline-block;
@@ -2831,3 +2815,19 @@ body.invitation-locked .hero-photo {
     transform: translateY(0);
 }
 
+
+
+.hero-photo-wrap .couple-names,
+.hero .hero-photo-wrap h1.couple-names,
+body.invitation-locked .hero .couple-names,
+body.invitation-opened .hero .couple-names {
+	top: 30% !important;
+}
+
+.hero-photo-wrap .groom-name,
+.hero-photo-wrap .bride-name,
+.hero-photo-wrap .couple-names i,
+.hero-photo-wrap .couple-names .couple-and {
+    font-size: clamp(42px, 6.2vw, 66px) !important;
+    line-height: 1.12 !important;
+}
