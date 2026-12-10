@@ -2746,7 +2746,6 @@ body.invitation-locked .hero-photo {
         height: 44px;
     }
 }
-/* Chuyển nút nhạc sang góc dưới bên trái */
 #musicToggle {
     position: fixed !important;
     left: 20px !important;
@@ -2755,7 +2754,6 @@ body.invitation-locked .hero-photo {
     z-index: 9999;
 }
 
-/* Nút hộp quà nằm phía trên nút nhạc */
 .gift-scroll-btn {
     left: 20px;
     bottom: 90px;
@@ -2814,5 +2812,22 @@ body.invitation-locked .hero-photo {
     transform: scale(0.92);
 }
 
+#giftScroll {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(10px);
 
+    transition:
+        opacity 0.5s ease,
+        visibility 0.5s ease,
+        transform 0.5s ease;
+}
+
+#giftScroll.is-visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+}
 

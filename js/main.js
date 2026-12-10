@@ -447,6 +447,7 @@ function openInvitation() {
 
     // Phát nhạc ngay trong thao tác click của người dùng.
     startBackgroundMusic();
+    showGiftScrollButton();
 
     if (invitation) {
         setTimeout(() => {
@@ -474,7 +475,7 @@ function initInvitation() {
             event.preventDefault();
             openInvitation();
         });
-    });
+    });    
 }
 
 
@@ -1027,6 +1028,18 @@ function initBlueBlossomDecor() {
 }
 
 /* =========================================================
+   14. HIỂN THỊ HỘP QUÀ
+========================================================= */
+function showGiftScrollButton() {
+    const giftScroll = document.getElementById("giftScroll");
+
+    if (giftScroll) {
+        giftScroll.classList.add("is-visible");
+    }
+}
+
+
+/* =========================================================
    12. KHỞI TẠO WEBSITE
 ========================================================= */
 
@@ -1094,4 +1107,18 @@ document.addEventListener("DOMContentLoaded", function () {
 
     });
 
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+    const giftScrollBtn = document.getElementById("giftScroll");
+    const giftSection = document.getElementById("card-box");
+
+    if (giftScrollBtn && giftSection) {
+        giftScrollBtn.addEventListener("click", function () {
+            giftSection.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+        });
+    }
 });
