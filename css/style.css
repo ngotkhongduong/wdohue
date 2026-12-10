@@ -1082,7 +1082,7 @@ body.invitation-opened .hero {
 }
 
 .event-location {
-    margin-bottom: 24px;
+    margin-bottom: 12px;
 }
 
 .event-place {
@@ -1146,8 +1146,7 @@ body.invitation-opened .hero {
 .text-link,
 .calendar-link {
     display: inline-block;
-    padding-bottom: 3px;
-
+   
     color: #214f9a;
     text-decoration: none;
     border-bottom: 1px solid #8da9d3;
