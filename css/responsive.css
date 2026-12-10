@@ -623,7 +623,7 @@
     .hero-heart-box .couple-names,
     body.invitation-locked .hero .hero-heart-box .couple-names {
         position: relative !important;
-        top: 28% !important;
+        top: 22% !important;
         left: auto !important;
         z-index: 5 !important;
         width: 84% !important;
