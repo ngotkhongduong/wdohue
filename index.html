@@ -31,32 +31,40 @@
     <section class="hero" id="home">      
 
 		<div class="hero-photo-wrap">
-			<button class="open-invitation" id="openInvitation">
-					<span class="seal">‪‪𑣲⋆</span>
-					<span class="tapp">Chạm để mở thiệp</span>
-			</button>	
-			<h1 class="couple-names">				
-				<span class="groom-name">Thành Đô</span>
-				
-				<span class="bride-name"><br><i class="couple-and"> & </i> Bích Huệ</span>
-				<br>								
-			</h1>
-			<h2 class="save-the-date">Save the date 𝄞
-			<p class="hero-date" data-wedding-date>NGÀY ... THÁNG ... NĂM ...</p></h2>
-			
+		  <button class="hero-photo photo-frame invitation-trigger"
+				  type="button"
+				  data-open-invitation
+				  aria-label="Chạm để mở thiệp">
+			<img src="images/00.jpg"
+				 alt="Chạm để mở thiệp"
+				 onerror="this.parentElement.classList.add('image-empty')">
+		  </button>
 
-			<button class="hero-photo photo-frame invitation-trigger"
-				type="button"
-				data-open-invitation
-				aria-label="Chạm để mở thiệp">
-				<img src="images/00.jpg"
-					 alt="Chạm để mở thiệp"
-					 onerror="this.parentElement.classList.add('image-empty')">
+		  <div class="hero-overlay-content">
+			<div class="hero-center-stack">
+			  <div class="hero-heart-box">
+				<svg class="hero-heart-svg" viewBox="0 0 240 210" aria-hidden="true">
+				  <path d="M120 194 C120 194 18 128 18 62 C18 30 43 10 71 10 C92 10 110 22 120 39 C130 22 148 10 169 10 C197 10 222 30 222 62 C222 128 120 194 120 194 Z" />
+				</svg>
+
+				<h1 class="couple-names">
+				  <span class="groom-name">Thành Đô</span>
+				  <span class="bride-name"><i class="couple-and">&amp;</i> Bích Huệ</span>
+				</h1>
+			  </div>
+
+			  <div class="hero-date-block">
+				<p class="save-the-date">Save the date 𝄞</p>
+				<p class="hero-date" data-wedding-date>27/12/2026</p>
+			  </div>
+			</div>
+
+			<button class="open-invitation" id="openInvitation" type="button">
+			  <span class="seal">𑣲⋆</span>
+			  <span class="tapp">Chạm để mở thiệp</span>
 			</button>
-			
-			
-			
-		</div>      
+		  </div>
+		</div>   
            
     </section>
 	

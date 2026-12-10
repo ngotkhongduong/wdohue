@@ -97,12 +97,8 @@ p {
 }
 
 .page-frame {
-    position: fixed;
-    inset: 12px;
-    z-index: 20;
-    border: 1px solid rgba(104, 146, 198, .34);
-    border-radius: 3px;
-    pointer-events: none;
+	display: none !important;
+    border: none !important;
 }
 
 /* =========================================================
@@ -1714,4 +1710,487 @@ footer {
         animation: none;
         opacity: 1;
     }
+}
+
+/* 1. Xóa toàn bộ khoảng cách phía trên của trang và khu vực hero */
+html,
+body,
+main,
+.hero,
+.hero-photo-wrap {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+/* 2. Khi mở thiệp: bỏ padding 55px 22px 65px ở .hero để ảnh sát trên cùng */
+body.invitation-opened .hero {
+    padding: 0 !important;
+    min-height: 100svh;
+}
+
+/* Nếu muốn ảnh sát mép trên cùng màn hình (nằm dưới thanh header trong suốt hoặc không bị header đẩy xuống) */
+body.invitation-opened .site-header {
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 703px; /* khớp với độ rộng body desktop của bạn */
+    background: rgba(250, 253, 255, .75);
+}
+
+/* 3. Khi thiệp đang khóa (màn hình chờ): để ảnh tràn full màn hình sát mép trên */
+body.invitation-locked .hero {
+    justify-content: flex-start !important;
+    padding: 0 !important;
+}
+
+body.invitation-locked .hero-photo-wrap {
+    width: 100%;
+    height: 100svh;
+    min-height: 100svh;
+}
+
+body.invitation-locked .hero-photo {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+}
+
+/* 4. Đảm bảo ảnh bên trong bám từ mép trên xuống */
+.hero-photo.photo-frame.invitation-trigger img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center; /* giữ phần đầu cô dâu chú rể không bị cắt sát mép trên */
+}
+
+
+/* Khung hero & ảnh: hiển thị trọn chiều cao màn hình */
+.hero {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 100svh !important;
+  height: 100svh !important;
+  max-height: 100svh !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+  background: transparent !important;
+}
+
+.hero-photo-wrap {
+  position: relative !important;
+  height: 100svh !important;
+  max-height: 100svh !important;
+  width: auto !important;
+  max-width: 100% !important;
+  aspect-ratio: 3 / 4;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+
+.hero-photo.photo-frame.invitation-trigger {
+  position: relative !important;
+  inset: auto !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
+
+.hero-photo.photo-frame.invitation-trigger img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  object-position: center !important;
+}
+
+/* Lớp phủ căn chỉnh toàn bộ chữ & nút trên ảnh */
+.hero-overlay-content {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 8% 5% 5%;
+}
+
+/* Tên cô dâu chú rể: nổi rõ ở vùng giữa váy */
+.hero-overlay-content .couple-names {
+  position: static !important;
+  transform: none !important;
+  margin-top: auto !important;
+  margin-bottom: 18% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 2px;
+  color: #0d3563 !important;
+  text-shadow:
+    0 0 10px rgba(255, 255, 255, 0.95),
+    0 2px 6px rgba(255, 255, 255, 0.9) !important;
+}
+
+.hero-overlay-content .groom-name,
+.hero-overlay-content .bride-name {
+  margin: 0 !important;
+  font-family: var(--script), "Great Vibes", cursive !important;
+  font-size: clamp(30px, 4.6vw, 44px) !important;
+  font-weight: 400 !important;
+  line-height: 1.15 !important;
+  color: #0d3563 !important;
+}
+
+.hero-overlay-content .bride-name {
+  padding-left: 28px; /* tạo độ so le nhẹ giống ảnh mẫu */
+}
+
+.hero-overlay-content .couple-and {
+  font-family: var(--serif), "Cormorant Garamond", Georgia, serif !important;
+  font-style: italic !important;
+  font-size: 0.78em !important;
+  color: #2b5f9e !important;
+  margin-right: 4px;
+}
+
+/* Hàng dưới: Save the date + Ngày bên trái | Nút mở thiệp nhỏ bên phải */
+.hero-bottom-bar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+}
+
+.hero-date-block {
+  text-align: left;
+}
+
+.hero-overlay-content .save-the-date {
+  position: static !important;
+  margin: 0 0 2px 0 !important;
+  font-family: var(--script), "Great Vibes", cursive !important;
+  font-size: clamp(20px, 2.8vw, 27px) !important;
+  line-height: 1.15 !important;
+  letter-spacing: 0.5px;
+  color: #b51929 !important;
+  text-align: left !important;
+  text-shadow:
+    0 0 8px rgba(255, 255, 255, 0.95),
+    0 1px 4px rgba(255, 255, 255, 0.9) !important;
+}
+
+.hero-overlay-content .hero-date {
+  position: static !important;
+  margin: 0 !important;
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+  font-style: italic !important;
+  font-weight: 700 !important;
+  font-size: clamp(19px, 3vw, 28px) !important;
+  line-height: 1.15 !important;
+  letter-spacing: 1px;
+  color: #b51929 !important;
+  text-align: left !important;
+  text-shadow:
+    0 0 8px rgba(255, 255, 255, 0.95),
+    0 1px 4px rgba(255, 255, 255, 0.9) !important;
+}
+
+/* Thu nhỏ nút Chạm để mở thiệp */
+.hero-overlay-content .open-invitation {
+  position: static !important;
+  transform: none !important;
+  margin: 0 !important;
+  height: auto !important;
+  padding: 7px 14px !important;
+  gap: 6px !important;
+  border-radius: 999px !important;
+  background: rgba(255, 255, 255, 0.92) !important;
+  border: 1px solid #8fb1dc !important;
+  box-shadow: 0 4px 14px rgba(23, 52, 95, 0.14) !important;
+  pointer-events: auto;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.hero-overlay-content .open-invitation .seal {
+  font-size: 12px !important;
+  line-height: 1 !important;
+}
+
+.hero-overlay-content .open-invitation .tapp {
+  font-family: "DM Sans", sans-serif !important;
+  font-size: 11.5px !important;
+  font-weight: 500 !important;
+  line-height: 1.2 !important;
+  color: #1d4982 !important;
+}
+
+/* Khung chứa trái tim và tên cặp đôi */
+.hero-heart-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: clamp(240px, 56%, 360px);
+  aspect-ratio: 240 / 210;
+  margin: auto auto 10% auto;
+}
+
+/* Hình trái tim SVG tông xanh dịu, bán trong suốt */
+.hero-heart-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 10px 24px rgba(23, 52, 95, 0.16));
+}
+
+.hero-heart-svg path {
+  fill: rgba(220, 236, 252, 0.84);
+  stroke: rgba(126, 165, 212, 0.65);
+  stroke-width: 2.2;
+  stroke-linejoin: round;
+}
+
+/* Đưa chữ Thành Đô & Bích Huệ nổi bật chính giữa trái tim */
+.hero-heart-box .couple-names {
+  position: relative !important;
+  z-index: 2;
+  transform: translateY(-6%) !important; /* nhích nhẹ lên phần bụng trái tim cho rộng chỗ */
+  margin: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 2px;
+  color: #0c2f59 !important;
+  text-shadow: 0 1px 6px rgba(255, 255, 255, 0.95) !important;
+}
+
+.hero-heart-box .groom-name,
+.hero-heart-box .bride-name {
+  margin: 0 !important;
+  font-family: var(--script), "Great Vibes", cursive !important;
+  font-size: clamp(28px, 4.2vw, 40px) !important;
+  font-weight: 400 !important;
+  line-height: 1.15 !important;
+  color: #0c2f59 !important;
+}
+
+.hero-heart-box .bride-name {
+  padding-left: 24px;
+}
+
+.hero-heart-box .couple-and {
+  font-family: var(--serif), "Cormorant Garamond", Georgia, serif !important;
+  font-style: italic !important;
+  font-size: 0.78em !important;
+  color: #275a99 !important;
+  margin-right: 4px;
+}
+
+/* Khung chứa trái tim lớn hơn, cao hơn và nghiêng sang phải nhẹ */
+.hero-heart-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: clamp(275px, 66%, 420px); /* lớn hơn một chút so với trước */
+  aspect-ratio: 240 / 210;
+  margin: auto auto 22% auto; /* tăng margin-bottom để đẩy trái tim lên cao hơn */
+  transform: translateX(4%) rotate(7deg); /* nghiêng sang phải nhẹ */
+  transform-origin: center center;
+}
+
+/* Giữ chữ bên trong thẳng và cân ở phần giữa/bụng trái tim */
+.hero-heart-box .couple-names {
+  position: relative !important;
+  z-index: 2;
+  transform: rotate(-7deg) translateY(-4%) !important; /* bù góc nghiêng để chữ dễ đọc */
+  margin: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 2px;
+  color: #0c2f59 !important;
+  text-shadow: 0 1px 6px rgba(255, 255, 255, 0.95) !important;
+}
+
+/* 1. Trái tim lớn hơn một chút, đẩy lên cao nhẹ và hơi nghiêng sang phải */
+.hero-heart-box {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: clamp(310px, 76%, 480px) !important;
+  aspect-ratio: 240 / 210 !important;
+  margin: auto auto 24% auto !important;
+  transform: translateX(3%) rotate(6deg) !important;
+  transform-origin: center center !important;
+  overflow: visible !important;
+}
+
+.hero-heart-svg {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: visible !important;
+  filter: drop-shadow(0 10px 24px rgba(23, 52, 95, 0.16)) !important;
+}
+
+/* 2. Ép chữ Thành Đô & Bích Huệ nằm ngay chính giữa trái tim, xóa mọi margin lệch cũ */
+.hero-heart-box .couple-names {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  z-index: 5 !important;
+  width: 82% !important;
+  max-width: 82% !important;
+  margin: 0 !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 2px !important;
+  transform: rotate(-6deg) translateY(-4%) !important;
+  pointer-events: none !important;
+  color: #0b2d56 !important;
+  text-shadow:
+    0 0 10px rgba(255, 255, 255, 0.98),
+    0 2px 6px rgba(255, 255, 255, 0.92) !important;
+}
+
+.hero-heart-box .groom-name,
+.hero-heart-box .bride-name {
+  display: block !important;
+  width: auto !important;
+  margin: 0 !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding: 0 !important;
+  font-family: var(--script), "Great Vibes", cursive !important;
+  font-size: clamp(30px, 4.5vw, 44px) !important;
+  font-weight: 400 !important;
+  line-height: 1.15 !important;
+  color: #0b2d56 !important;
+}
+
+.hero-heart-box .bride-name {
+  padding-left: 22px !important;
+}
+
+.hero-heart-box .couple-and {
+  display: inline-block !important;
+  font-family: var(--serif), "Cormorant Garamond", Georgia, serif !important;
+  font-style: italic !important;
+  font-size: 0.78em !important;
+  color: #255794 !important;
+  margin-right: 4px !important;
+}
+
+.hero-heart-box .couple-names {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  z-index: 5 !important;
+  width: 82% !important;
+  max-width: 82% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 2px !important;
+  /* Đẩy chữ lên cao hơn một chút (từ -4% đổi sang -14% đến -16%) */
+  transform: rotate(-6deg) translateY(-15%) !important;
+  pointer-events: none !important;
+  color: #0b2d56 !important;
+  text-shadow:
+    0 0 10px rgba(255, 255, 255, 0.98),
+    0 2px 6px rgba(255, 255, 255, 0.92) !important;
+}
+
+/* Khối gom trái tim + Save the date nằm liền mạch ở trung tâm ảnh */
+.hero-center-stack {
+  margin: auto auto 6% auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+/* Giảm margin-bottom của trái tim để Save the date nằm ngay sát bên dưới */
+.hero-center-stack .hero-heart-box {
+  margin: 0 auto 10px auto !important;
+}
+
+/* Cụm Save the date & Ngày cưới ngay dưới đỉnh nhọn trái tim */
+.hero-center-stack .hero-date-block {
+  position: relative;
+  z-index: 6;
+  text-align: center;
+  padding: 6px 20px 8px;
+  border-radius: 999px;
+  /* Lớp nền sương trắng mờ giúp chữ tách hẳn khỏi hoa văn ren váy cưới */
+  background: radial-gradient(
+    ellipse at center,
+    rgba(255, 255, 255, 0.85) 0%,
+    rgba(255, 255, 255, 0.45) 65%,
+    rgba(255, 255, 255, 0) 100%
+  );
+}
+
+.hero-center-stack .save-the-date {
+  position: static !important;
+  margin: 0 0 2px 0 !important;
+  font-family: var(--script), "Great Vibes", cursive !important;
+  font-size: clamp(26px, 3.8vw, 35px) !important; /* lớn hơn trước */
+  font-weight: 400 !important;
+  line-height: 1.15 !important;
+  letter-spacing: 0.6px !important;
+  color: #a61423 !important; /* đỏ rượu đậm nổi bật */
+  text-align: center !important;
+  text-shadow:
+    0 0 10px rgba(255, 255, 255, 1),
+    0 2px 6px rgba(255, 255, 255, 0.95) !important;
+}
+
+.hero-center-stack .hero-date {
+  position: static !important;
+  margin: 0 !important;
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+  font-style: italic !important;
+  font-weight: 700 !important;
+  font-size: clamp(25px, 3.9vw, 36px) !important; /* lớn và sắc nét hơn */
+  line-height: 1.1 !important;
+  letter-spacing: 1.5px !important;
+  color: #9b111e !important;
+  text-align: center !important;
+  text-shadow:
+    0 0 10px rgba(255, 255, 255, 1),
+    0 2px 6px rgba(255, 255, 255, 0.95) !important;
+}
+
+/* Giữ nút Chạm để mở thiệp gọn ở góc dưới bên phải */
+.hero-overlay-content > .open-invitation {
+  align-self: flex-end;
 }
