@@ -702,3 +702,65 @@
         object-position: center 20% !important;
     }
 }
+
+@media (max-width: 480px) {
+
+    .wedding-card-box {
+        padding: 30px 12px;
+    }
+
+    .wedding-gift {
+        width: min(100%, 310px);
+        height: 270px;
+    }
+
+    .gift-box-body {
+        height: 160px;
+    }
+
+    .gift-box-lid {
+        bottom: 150px;
+    }
+
+    .gift-letter {
+        bottom: 100px;
+    }
+
+    .wedding-qr-list {
+        gap: 10px;
+    }
+
+    .qr-card {
+        padding: 13px 7px;
+    }
+
+    .qr-card-title h4 {
+        font-size: 16px;
+    }
+
+    .qr-card img {
+        width: 100%;
+    }
+
+    .qr-heading h3 {
+        font-size: 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wedding-card-box *,
+    .wedding-card-box *::before,
+    .wedding-card-box *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .gift-scroll-btn {
+        left: 12px;
+        bottom: 82px;
+        width: 44px;
+        height: 44px;
+    }
+}

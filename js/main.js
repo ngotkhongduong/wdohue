@@ -233,7 +233,7 @@ function getRandomTrack() {
 function updateMusicButton(isPlaying) {
     if (!musicToggle) return;
 
-    musicToggle.textContent = isPlaying ? "Ⅱ" : "♪";
+    musicToggle.textContent = isPlaying ? "♫" : "♪";
 
     musicToggle.setAttribute(
         "aria-label",
