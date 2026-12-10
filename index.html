@@ -20,9 +20,9 @@
     <a class="brand" href="#home">Đ <span class="brand-and">&</span> H</a>
     <button class="menu-toggle" aria-label="Mở menu" aria-expanded="false">☰</button>
     <nav class="main-nav">
-      <a href="#story">Our story</a>
-      <a href="#events">Wedding day</a>
-      <a href="#gallery">Gallery</a>
+	  <a href="#events">Ngày cưới</a>
+	  <a href="#gallery">Album</a>
+      <a href="#card-box">Hộp quà</a>      
       <a class="nav-rsvp" href="#rsvp">RSVP</a>
     </nav>
   </header>
@@ -265,7 +265,7 @@
     <section class="gallery-section reveal" id="gallery">
       <div class="section-heading">
         <p class="eyebrow">THE MOMENTS</p>
-        <h2>Our gallery</h2>
+        <h2>Album của chúng mình</h2>
         <p>Little moments, endless memories.</p>
       </div>
       <div class="gallery-grid">
@@ -275,7 +275,127 @@
       </div>
     </section>
 	
-	<section class=" wedding-gift-box" id="card-box">
+	<section class="wedding-card-box" id="card-box">
+
+		<div class="wedding-card-inner">
+
+			<!-- Tiêu đề -->
+			<div class="wedding-card-heading">
+				<span class="wedding-card-subtitle">A LITTLE GIFT OF LOVE</span>
+				<h2>Hộp mừng cưới</h2>
+				<span class="wedding-card-divider">♡</span>
+				<p class="gift-hint" id="gift-hint-text">
+					Cảm ơn tình cảm của mọi người đã dành cho chúng mình!
+				</p>
+			</div>
+
+			<!-- Hộp quà -->
+			<button class="wedding-gift"
+					id="weddingGift"
+					type="button"
+					aria-label="Chạm để mở hộp mừng cưới"
+					aria-expanded="false">
+
+				<span class="gift-sparkle sparkle-1">✦</span>
+				<span class="gift-sparkle sparkle-2">✧</span>
+				<span class="gift-sparkle sparkle-3">♡</span>
+
+				<!-- Thiệp bên trong -->
+				<span class="gift-letter">
+					<span class="letter-heart">♡</span>
+					<span class="letter-title">With Love</span>
+					<span class="letter-names">Thành Đô<br>& Bích Huệ</span>
+					<span class="letter-message">
+						Thank you for your gift
+					</span>
+				</span>
+
+				<!-- Thân hộp -->
+				<span class="gift-box-body">
+					<span class="gift-box-front">
+						<span class="gift-box-ribbon"></span>
+						<span class="gift-box-band"></span>
+						<span class="gift-box-label">
+							<span>♡</span>
+							<span>Wedding Gift</span>
+						</span>
+					</span>
+				</span>
+
+				<!-- Nắp hộp -->
+				<span class="gift-box-lid">
+					<span class="gift-lid-ribbon"></span>
+					<span class="gift-bow">
+						<span class="bow-loop bow-left"></span>
+						<span class="bow-loop bow-right"></span>
+						<span class="bow-center"></span>
+					</span>
+				</span>
+
+			</button>
+
+			<p class="gift-hint" id="giftHint">
+				♡ Chạm vào hộp quà để mở ♡
+			</p>
+
+			<!-- Nội dung QR -->
+			<div class="wedding-qr-content" id="weddingQR">
+
+				<div class="qr-heading">
+					<span>♡</span>
+					<h3>Gửi lời chúc mừng đến chúng mình</h3>
+					<p class="gift-hint-if">
+						Nếu bạn muốn gửi món quà nhỏ đến cô dâu và chú rể, có thể quét mã QR sau nhé!
+					</p>
+				</div>
+
+				<div class="wedding-qr-list">
+
+					<!-- QR nhà gái -->
+					<div class="wedding-qr-item">
+						<div class="qr-card">
+							<div class="qr-card-title">
+								<span>♡</span>
+								<h4 >Mừng cưới nhà gái</h4>
+								<span class="for-gift">Cô dâu Bích Huệ</span>
+							</div>
+
+							<img src="images/HueQR.jpg"
+								 alt="Mã QR mừng cưới nhà gái"
+								 loading="lazy">
+
+							<p class="gift-hint">Trân trọng cảm ơn!</p>
+						</div>
+					</div>
+
+					<!-- QR nhà trai -->
+					<div class="wedding-qr-item">
+						<div class="qr-card">
+							<div class="qr-card-title">
+								<span>♡</span>
+								<h4>Mừng cưới nhà trai</h4>
+								<span class="for-gift">Chú rể Thành Đô</span>
+							</div>
+
+							<img src="images/DoQR.jpg"
+								 alt="Mã QR mừng cưới nhà trai"
+								 loading="lazy">
+
+							<p class="gift-hint">Trân trọng cảm ơn!</p>
+						</div>
+					</div>
+
+				</div>
+
+				<p class="wedding-card-thankyou">
+					Rất mong bạn có thể đến chung vui cùng chúng mình!
+					<span>♡</span>
+				</p>
+
+			</div>
+
+		</div>
+
 	</section>
 
     <section class="rsvp-section reveal" id="rsvp">

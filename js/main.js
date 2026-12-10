@@ -1053,3 +1053,45 @@ document.addEventListener("DOMContentLoaded", () => {
 
     initBlueBlossomDecor();
 });
+
+
+/* =========================================
+   WEDDING GIFT BOX
+========================================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const gift = document.getElementById("weddingGift");
+    const qrContent = document.getElementById("weddingQR");
+    const hint = document.getElementById("giftHint");
+    const hintText = document.getElementById("gift-hint-text");
+
+    if (!gift || !qrContent) return;
+
+    gift.addEventListener("click", function () {
+
+        const isOpen = gift.classList.toggle("is-open");
+
+        gift.setAttribute("aria-expanded", isOpen);
+
+        qrContent.classList.toggle("is-visible", isOpen);
+
+        if (hint) {
+            hint.textContent = isOpen
+                ? "♡ Cảm ơn bạn đã mở hộp quà ♡"
+                : "♡ Chạm vào hộp quà để mở ♡";
+            hintText.style.display = isOpen ? "none" : "block";
+        }
+
+        if (isOpen) {
+            setTimeout(() => {
+                qrContent.scrollIntoView({
+                    behavior: "smooth",
+                    block: "center"
+                });
+            }, 450);
+        }
+
+    });
+
+});

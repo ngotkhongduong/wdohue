@@ -2223,3 +2223,571 @@ body.invitation-locked .hero-photo {
 .hero-overlay-content > .open-invitation {
     align-self: flex-end;
 }
+
+
+/* =========================================
+   WEDDING GIFT BOX – BLUE THEME
+========================================= */
+
+.wedding-card-box {
+    --gift-blue: #8db9e8;
+    --gift-blue-light: #dcecff;
+    --gift-blue-dark: #527eaf;
+    --gift-navy: #365e8c;
+    --gift-white: #fffdfb;
+
+    width: 100%;
+    padding: 45px 15px;
+    overflow: hidden;
+    text-align: center;
+    color: var(--gift-navy);
+    box-sizing: border-box;
+}
+
+.wedding-card-box * {
+    box-sizing: border-box;
+}
+
+.wedding-card-inner {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Tiêu đề */
+
+.wedding-card-heading {
+    margin-bottom: 10px;
+}
+
+.wedding-card-subtitle {
+    display: block;
+    margin-bottom: 2px;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: blue;
+	
+}
+
+.wedding-card-heading h2 {
+    margin: 0;
+    font-family: "Times New Roman", Times, serif;
+    font-size: clamp(30px, 6vw, 42px);
+    font-weight: 600;
+    color: var(--gift-navy);
+}
+
+.wedding-card-divider {
+    display: block;
+	font-family: "Times New Roman", Times, serif;
+    margin: 1px 0;
+    font-size: 23px;
+    color: #8db9e8;
+}
+
+.wedding-card-heading p {
+    margin: 0 auto;
+    max-width: 380px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   GIFT BOX
+========================================= */
+
+.wedding-gift {
+    position: relative;
+    display: block;
+    width: min(100%, 340px);
+    height: 290px;
+    margin: 35px auto 10px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    perspective: 900px;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Thân hộp */
+
+.gift-box-body {
+    position: absolute;
+    z-index: 2;
+    left: 7%;
+    bottom: 0;
+    width: 86%;
+    height: 175px;
+    border-radius: 5px 5px 12px 12px;
+    background: linear-gradient(
+        135deg,
+        #c4dcf7,
+        #82b2e5 55%,
+        #6799d1
+    );
+    box-shadow:
+        0 15px 25px rgba(61, 103, 153, .22),
+        inset 5px 0 12px rgba(255,255,255,.35);
+    overflow: hidden;
+}
+
+.gift-box-front {
+    position: absolute;
+    inset: 0;
+}
+
+/* Dải ruy băng thân hộp */
+
+.gift-box-ribbon {
+    position: absolute;
+    left: 42%;
+    top: 0;
+    width: 16%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        #e7f2ff,
+        #ffffff,
+        #c5def8
+    );
+}
+
+.gift-box-band {
+    position: absolute;
+    left: 0;
+    top: 43%;
+    width: 100%;
+    height: 20%;
+    background: linear-gradient(
+        180deg,
+        #eaf4ff,
+        #ffffff,
+        #c6def8
+    );
+}
+
+/* Nhãn hộp */
+
+.gift-box-label {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    transform: translate(-50%, -50%);
+    color: #527eaf;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 14px;
+    font-style: italic;
+    white-space: nowrap;
+}
+
+.gift-box-label span:first-child {
+    font-size: 23px;
+}
+
+/* Nắp hộp */
+
+.gift-box-lid {
+    position: absolute;
+    z-index: 4;
+    left: 3%;
+    bottom: 164px;
+    width: 94%;
+    height: 47px;
+    border-radius: 7px;
+    background: linear-gradient(
+        180deg,
+        #d9eaff,
+        #91b9e6 85%
+    );
+    box-shadow:
+        0 7px 13px rgba(52, 92, 140, .2),
+        inset 0 4px 8px rgba(255,255,255,.7);
+    transform-origin: left bottom;
+    transition: transform .9s ease;
+}
+
+.gift-lid-ribbon {
+    position: absolute;
+    left: 42%;
+    top: 0;
+    width: 16%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        #fff,
+        #eaf4ff,
+        #fff
+    );
+}
+
+/* Nơ ruy băng */
+
+.gift-bow {
+    position: absolute;
+    left: 50%;
+    top: -43px;
+    width: 110px;
+    height: 55px;
+    transform: translateX(-50%);
+}
+
+.bow-loop {
+    position: absolute;
+    top: 5px;
+    width: 55px;
+    height: 36px;
+    border: 9px solid #f6fbff;
+    background: linear-gradient(135deg, #d7eaff, #85b2e5);
+    box-shadow: 0 3px 6px rgba(53, 94, 140, .15);
+}
+
+.bow-left {
+    left: 2px;
+    border-radius: 80% 20% 70% 30%;
+    transform: rotate(22deg);
+}
+
+.bow-right {
+    right: 2px;
+    border-radius: 20% 80% 30% 70%;
+    transform: rotate(-22deg);
+}
+
+.bow-center {
+    position: absolute;
+    z-index: 2;
+    left: 50%;
+    top: 17px;
+    width: 24px;
+    height: 24px;
+    border-radius: 5px;
+    background: linear-gradient(135deg, #fff, #b4d2f2);
+    transform: translateX(-50%);
+    box-shadow: 0 2px 5px rgba(50, 90, 140, .2);
+}
+
+/* Thiệp bên trong */
+
+.gift-letter {
+    position: absolute;
+    z-index: 1;
+    left: 15%;
+    bottom: 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 70%;
+    height: 175px;
+    padding: 10px;
+    border: 1px solid #d9e7f6;
+    border-radius: 5px;
+    background: #fffdfb;
+    color: var(--gift-navy);
+    box-shadow: 0 4px 15px rgba(50, 90, 140, .1);
+    transition: transform .9s ease;
+}
+/* Khi mở hộp: đưa thiệp lên trên nắp */
+.wedding-gift.is-open .gift-letter {
+    z-index: 6;
+    transform: translateY(-95px);
+}
+
+/* Nắp hộp bật lên */
+.wedding-gift.is-open .gift-box-lid {
+    z-index: 5;
+    transform: translate(-15px, -65px) rotate(-13deg);
+}
+
+
+.letter-heart {
+    font-size: 22px;
+}
+
+.letter-title {
+    margin-top: 4px;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 15px;
+    font-style: italic;
+}
+
+.letter-names {
+    margin-top: 5px;
+    font-family: var(--script), "Great Vibes", cursive;
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 1.1;
+
+}
+
+.letter-message {
+    margin-top: 8px;
+    font-size: 9px;
+    letter-spacing: 1px;
+	font-family: "Times New Roman", Times, serif;
+	font-style: italic;
+}
+.for-gift{
+	margin-top: 8px;
+    font-size: 8px;
+    letter-spacing: 1px;
+	font-family: var(--script), "Great Vibes", cursive; 
+}
+
+/* Hiệu ứng trang trí */
+
+.gift-sparkle {
+    position: absolute;
+    z-index: 5;
+    color: #85aeda;
+    animation: giftFloat 2.5s ease-in-out infinite;
+}
+
+.sparkle-1 {
+    top: 25px;
+    left: 5%;
+    font-size: 23px;
+}
+
+.sparkle-2 {
+    top: 75px;
+    right: 5%;
+    font-size: 27px;
+    animation-delay: .5s;
+}
+
+.sparkle-3 {
+    top: 5px;
+    right: 20%;
+    font-size: 19px;
+    animation-delay: 1s;
+}
+
+@keyframes giftFloat {
+    0%, 100% {
+        transform: translateY(0);
+        opacity: .6;
+    }
+    50% {
+        transform: translateY(-9px);
+        opacity: 1;
+    }
+}
+
+/* =========================================
+   OPEN GIFT ANIMATION
+========================================= */
+
+.wedding-gift.is-open .gift-box-lid {
+    transform: translate(-15px, -65px) rotate(-13deg);
+}
+
+.wedding-gift.is-open .gift-letter {
+    transform: translateY(-95px);
+}
+
+.wedding-gift.is-open .gift-sparkle {
+    animation-duration: 1s;
+}
+
+/* Hướng dẫn */
+
+.gift-hint {
+    margin: 17px 0 35px;
+    color: var(--gift-blue-dark);
+    font-size: 15px;
+    font-style: italic;
+    animation: giftHint 1.8s ease-in-out infinite;
+	font-family: "Times New Roman", Times, serif;
+}
+.gift-hint-if {
+    color: var(--gift-blue-dark);
+    font-size: 11px;
+    font-style: italic;
+	font-family: "Times New Roman", Times, serif;
+}
+
+@keyframes giftHint {
+    0%, 100% { opacity: .65; }
+    50% { opacity: 1; }
+}
+
+/* =========================================
+   QR CONTENT
+========================================= */
+
+.wedding-qr-content {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transform: translateY(20px);
+    transition:
+        max-height 1s ease,
+        opacity .7s ease,
+        transform .7s ease;
+}
+
+.wedding-qr-content.is-visible {
+    max-height: 1100px;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.qr-heading {
+    margin: 10px auto 25px;
+    max-width: 430px;
+}
+
+.qr-heading > span {
+    font-size: 26px;
+    color: var(--gift-blue-dark);
+}
+
+.qr-heading h3 {
+    margin: 7px 0;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 25px;
+    color: var(--gift-navy);
+}
+
+.qr-heading p {
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* Danh sách QR */
+
+.wedding-qr-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.qr-card {
+    height: 100%;
+    padding: 18px 12px;
+    border: 1px solid #d5e6f8;
+    border-radius: 12px;
+    background: linear-gradient(
+        145deg,
+        #ffffff,
+        #edf5ff
+    );
+    box-shadow: 0 7px 20px rgba(73, 119, 171, .09);
+}
+
+.qr-card-title {
+    margin-bottom: 12px;
+}
+
+.qr-card-title span {
+    color: var(--gift-blue-dark);
+    font-size: 20px;
+}
+
+.qr-card-title h4 {
+    margin: 5px 0;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 19px;
+    color: var(--gift-navy);
+}
+
+.qr-card img {
+    display: block;
+    width: min(100%, 180px);
+    aspect-ratio: 1;
+    object-fit: contain;
+    margin: 0 auto;
+    padding: 7px;
+    border: 1px solid #dce7f4;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.qr-card p {
+    margin: 10px 0 0;
+    font-size: 12px;
+    font-style: italic;
+    color: var(--gift-blue-dark);
+}
+
+/* Lời cảm ơn */
+
+.wedding-card-thankyou {
+    margin: 30px 0 0;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 16px;
+    font-style: italic;
+    color: var(--gift-navy);
+}
+
+.wedding-card-thankyou span {
+    display: block;
+    margin-top: 8px;
+    font-size: 23px;
+    color: var(--gift-blue-dark);
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .wedding-card-box {
+        padding: 30px 12px;
+    }
+
+    .wedding-gift {
+        width: min(100%, 310px);
+        height: 270px;
+    }
+
+    .gift-box-body {
+        height: 160px;
+    }
+
+    .gift-box-lid {
+        bottom: 150px;
+    }
+
+    .gift-letter {
+        bottom: 100px;
+    }
+
+    .wedding-qr-list {
+        gap: 10px;
+    }
+
+    .qr-card {
+        padding: 13px 7px;
+    }
+
+    .qr-card-title h4 {
+        font-size: 16px;
+    }
+
+    .qr-card img {
+        width: 100%;
+    }
+
+    .qr-heading h3 {
+        font-size: 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wedding-card-box *,
+    .wedding-card-box *::before,
+    .wedding-card-box *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
