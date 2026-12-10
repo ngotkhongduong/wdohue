@@ -623,7 +623,7 @@
     .hero-heart-box .couple-names,
     body.invitation-locked .hero .hero-heart-box .couple-names {
         position: relative !important;
-        top: auto !important;
+        top: 28% !important;
         left: auto !important;
         z-index: 5 !important;
         width: 84% !important;
@@ -647,7 +647,7 @@
         margin: 0 !important;
         padding: 0 !important;
         font-family: var(--script), "Great Vibes", cursive !important;
-        font-size: clamp(28px, 7.6vw, 38px) !important;
+        font-size: clamp(49px, 7.6vw, 60px) !important;
         line-height: 1.15 !important;
     }
 
