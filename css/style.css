@@ -2612,6 +2612,7 @@ body.invitation-locked .hero-photo {
 	font-family: "Times New Roman", Times, serif;
 }
 
+
 @keyframes giftHint {
     0%, 100% { opacity: .65; }
     50% { opacity: 1; }
@@ -2651,7 +2652,7 @@ body.invitation-locked .hero-photo {
 .qr-heading h3 {
     margin: 7px 0;
     font-family: "Times New Roman", Times, serif;
-    font-size: 25px;
+    font-size: 20px;
     color: var(--gift-navy);
 }
 
