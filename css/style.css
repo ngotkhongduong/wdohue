@@ -2831,3 +2831,135 @@ body.invitation-opened .hero .couple-names {
     font-size: clamp(42px, 6.2vw, 66px) !important;
     line-height: 1.12 !important;
 }
+
+/* =========================================================
+   OVERRIDE: 3-LINE COUPLE NAMES (STAGGERED, RAISED & SAFE MARGINS)
+   ========================================================= */
+
+.hero-overlay-content {
+    padding: 4% 5% 3% !important;
+    justify-content: flex-end !important;
+}
+
+/* Nâng toàn bộ cụm tên + ngày cưới lên phía trên (vùng dấu X đỏ) */
+.hero-center-stack {
+    width: 100% !important;
+    margin: auto 0 11% 0 !important; /* tăng margin-bottom để đẩy cả cụm lên cao */
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+}
+
+.hero-heart-box,
+.hero-center-stack .hero-heart-box {
+    width: 100% !important;
+    max-width: 100% !important;
+    aspect-ratio: auto !important;
+    margin: 0 0 8px 0 !important;
+    padding: 0 !important;
+    transform: none !important;
+}
+
+.hero-heart-box .couple-names,
+.hero-photo-wrap .couple-names,
+.hero .hero-photo-wrap h1.couple-names,
+body.invitation-locked .hero .couple-names,
+body.invitation-opened .hero .couple-names {
+    position: static !important;
+    top: auto !important;
+    left: auto !important;
+    transform: none !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    gap: 0 !important;
+
+    text-shadow:
+        0 0 12px rgba(255, 255, 255, 0.98),
+        0 2px 6px rgba(255, 255, 255, 0.95) !important;
+}
+
+/* Dòng 1: Thành Đô - Cỡ chữ lớn hơn, thụt lề trái 6% để nét chữ T không tràn ảnh */
+.hero-heart-box .groom-name,
+.hero-photo-wrap .groom-name {
+    align-self: flex-start !important;
+    text-align: left !important;
+    margin: 0 !important;
+    padding-left: 6% !important;
+    font-family: var(--script), "Great Vibes", cursive !important;
+    font-size: clamp(44px, 6.8vw, 62px) !important;
+    font-weight: 400 !important;
+    line-height: 1.25 !important;
+    color: #0d2e5c !important;
+    animation: groomEnter 1s ease-out both !important;
+}
+
+/* Dòng 2: Dấu & kéo sát vào giữa, hơi chếch sang trái theo mũi tên đỏ */
+.couple-and-line {
+    align-self: center !important;
+    display: block !important;
+    margin: -10px 0 -3px -3% !important;
+    padding: 0 !important;
+    font-family: var(--script), "Great Vibes", cursive !important;
+    font-size: clamp(32px, 5vw, 46px) !important;
+    font-weight: 400 !important;
+    line-height: 1.35 !important;
+    color: #25538c !important;
+    text-align: center !important;
+    animation: ampersandEnter 1s ease-out .25s both !important;
+}
+
+/* Dòng 3: Bích Huệ - Cỡ chữ lớn tương ứng, thụt lề phải 5% để không chạm mép phải */
+.hero-heart-box .bride-name,
+.hero-photo-wrap .bride-name {
+    align-self: flex-end !important;
+    text-align: right !important;
+    margin: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 5% !important;
+    font-family: var(--script), "Great Vibes", cursive !important;
+    font-size: clamp(44px, 6.8vw, 62px) !important;
+    font-weight: 400 !important;
+    line-height: 0.95 !important;
+    color: #0d2e5c !important;
+    animation: brideEnter 1s ease-out .45s both !important;
+}
+
+/* Khối Save the date & 27/12/2026 đi cùng cụm tên lên trên */
+.hero-center-stack .hero-date-block {
+    margin-top: 6px !important;
+    padding: 4px 18px 2px !important;
+    background: radial-gradient(
+        ellipse at center,
+        rgba(255, 255, 255, 0.85) 0%,
+        rgba(255, 255, 255, 0.35) 70%,
+        rgba(255, 255, 255, 0) 100%
+    ) !important;
+}
+
+.hero-center-stack .save-the-date {
+    font-size: clamp(23px, 3.5vw, 32px) !important;
+    color: #9e1422 !important;
+    margin-bottom: 0 !important;
+}
+
+.hero-center-stack .hero-date {
+    font-size: clamp(22px, 3.5vw, 31px) !important;
+    color: #9e1422 !important;
+}
+
+/* Nút Chạm để mở thiệp đặt lại ở cuối ảnh (góc dưới bên phải) */
+.hero-overlay-content > .open-invitation {
+    position: absolute !important;
+    top: auto !important;
+    bottom: 2.5% !important;
+    right: 3.5% !important;
+    left: auto !important;
+    margin: 0 !important;
+    z-index: 15 !important;
+}
