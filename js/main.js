@@ -194,12 +194,7 @@ const musicPlaylist = [
     "music/wedding_04.mp3",
     "music/wedding_05.mp3",
     "music/wedding_06.mp3",
-    "music/wedding_07.mp3",
-    "music/wedding_08.mp3",
-    "music/wedding_09.mp3",
-    "music/wedding_10.mp3",
-    "music/wedding_11.mp3",
-    "music/wedding_12.mp3"    
+    "music/wedding_07.mp3"   
 ];
 
 let currentTrack = "";
